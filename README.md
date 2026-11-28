@@ -33,7 +33,8 @@ DeadEnd/
 ├── 💻 CONTRIBUTING.md                   # Contributing guidelines
 ├── 📝 .editorconfig                     # EditorConfig for consistent coding styles
 ├── ✅ exclusions.txt                    # Explicit domains to never block (false positives)
-├── 🖼️ favicon.ico                       # Favicon for GitHub Pages deployment
+├── 🖼️ favicon-192.png                   # Favicon for GitHub Pages deployment in PNG format
+├── 🖼️ favicon.ico                       # Favicon for GitHub Pages deployment in ICO format
 ├── 🧹 filter.txt                        # Auto-generated blocklist for AdGuard Home
 ├── 🛠️ _config.txt                       # Config file for deployment with GitHub Pages
 ├── 🔎 .aglintrc.yaml                    # Generated config for AGLint tool
@@ -51,7 +52,6 @@ DeadEnd/
 │       ├── 💡 gh-pages.yml              # Deploy with GitHub Pages dependencies preinstalled
 │       └── ⬆️ renovate.yml              # Renovatebot workflow for dependencies update
 ├── 🙈 .gitignore                        # Git ignore rules
-├── 🩼 head-custom.html                  # Additional file to inject favicon
 ├── ➕ inclusions.txt                    # Explicit domains to block (manual additions)
 ├── ⚖️ LICENSE                           # MIT License agreement
 ├── 🎨 logo.png                          # Project logo and branding
