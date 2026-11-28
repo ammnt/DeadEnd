@@ -51,6 +51,7 @@ DeadEnd/
 │       ├── 💡 gh-pages.yml              # Deploy with GitHub Pages dependencies preinstalled
 │       └── ⬆️ renovate.yml              # Renovatebot workflow for dependencies update
 ├── 🙈 .gitignore                        # Git ignore rules
+├── 🩼 head-custom.html                  # Additional file to inject favicon
 ├── ➕ inclusions.txt                    # Explicit domains to block (manual additions)
 ├── ⚖️ LICENSE                           # MIT License agreement
 ├── 🎨 logo.png                          # Project logo and branding
