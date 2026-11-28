@@ -34,6 +34,7 @@ DeadEnd/
 ├── 📝 .editorconfig                     # EditorConfig for consistent coding styles
 ├── ✅ exclusions.txt                    # Explicit domains to never block (false positives)
 ├── 🧹 filter.txt                        # Auto-generated blocklist for AdGuard Home
+├── 🛠️ _config.txt                       # Config file for deployment with GitHub Pages
 ├── 🔎 .aglintrc.yaml                    # Generated config for AGLint tool
 ├── 🔧 .gitattributes                    # Git attributes for language detection
 ├── 🗂️ .github/                          # GitHub-specific configuration
@@ -46,6 +47,7 @@ DeadEnd/
 │   └── 🔄 workflows/                    # GitHub Actions CI/CD pipelines
 │       ├── 🔨 build.yml                 # Scheduled filter building and testing
 │       ├── 🔒 codeql.yml                # CodeQL static security analysis
+│       ├── 💡 gh-pages.yml              # Deploy with GitHub Pages dependencies preinstalled
 │       └── ⬆️ renovate.yml              # Renovatebot workflow for dependencies update
 ├── 🙈 .gitignore                        # Git ignore rules
 ├── ➕ inclusions.txt                    # Explicit domains to block (manual additions)

@@ -1,0 +1,9 @@
+title: Ваш заголовок сайта
+description: Описание вашего сайта
+
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-remote-theme
+
+minima:
+  skin: dark
