@@ -33,6 +33,7 @@ DeadEnd/
 ├── 💻 CONTRIBUTING.md                   # Contributing guidelines
 ├── 📝 .editorconfig                     # EditorConfig for consistent coding styles
 ├── ✅ exclusions.txt                    # Explicit domains to never block (false positives)
+├── 🖼️ favicon.ico                       # Favicon for GitHub Pages deployment
 ├── 🧹 filter.txt                        # Auto-generated blocklist for AdGuard Home
 ├── 🛠️ _config.txt                       # Config file for deployment with GitHub Pages
 ├── 🔎 .aglintrc.yaml                    # Generated config for AGLint tool
