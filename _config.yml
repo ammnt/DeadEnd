@@ -1,9 +1,4 @@
 title: DeadEnd DNS filter for AdGuard Home🚧
 description: The enhanced and optimized DNS filter for AdGuard Home🚧
 
-remote_theme: jekyll/minima
-plugins:
-  - jekyll-remote-theme
-
-minima:
-  skin: dark
+remote_theme: lewismiddleton/cayman-dark
