@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@adguard/diff-builder@1.1.4", "@adguard/diff-builder@1.1.9":
+"@adguard/diff-builder@1.1.9":
   version "1.1.9"
   resolved "https://registry.yarnpkg.com/@adguard/diff-builder/-/diff-builder-1.1.9.tgz#87891162a694b94d2aba1a1bb33dddea07499940"
   integrity sha512-thbK6ZoTZo4iICOBS3O+GQWuMjN8kr4RFpU0MfUR0oqzxh0d4ibWjpxz7CdFZd+FTz7wEce76AVDlqh1X5JoiA==
@@ -10,12 +10,12 @@
     commander "^11.1.0"
     crypto-js "^4.2.0"
 
-"@adguard/filters-downloader@3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@adguard/filters-downloader/-/filters-downloader-3.1.0.tgz#d055c04b18f7c8d4e40eb16ef4c4194b991da428"
-  integrity sha512-yPIp5tgvbYQpar1WsCqf/pYSYT3OlxFAeBWvaMosOWkFFYrAClcHu8M+FxJg4MIGYrn3GqU7fv8X3vFO1uqMZA==
+"@adguard/filters-downloader@3.1.0", "@adguard/filters-downloader@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@adguard/filters-downloader/-/filters-downloader-3.1.1.tgz#a613825bc84a8e214dcf93a009b0e0a3681e619b"
+  integrity sha512-iUaWJG5yA47RoJReqipH5b3fuoBG9Fuuw9LnbbLDJuuPS+5QxcgdfHVZ5wXZRnwP+AcQqFfteeJfp3Wt0OHHAQ==
   dependencies:
-    "@adguard/diff-builder" "1.1.4"
+    "@adguard/diff-builder" "1.1.9"
     crypto-js "4.2.0"
 
 "@adguard/hostlist-compiler@3.0.0":
@@ -189,6 +189,10 @@ fast-deep-equal@^3.1.3:
   resolved "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz"
   integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
 
+fast-json-stable-stringify@^2.0.0:
+  version "2.1.0"
+  resolved "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+  integrity sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw==
 fast-uri@^3.0.1:
   version "3.1.9"
   resolved "https://registry.yarnpkg.com/fast-uri/-/fast-uri-3.1.9.tgz#f1deba822b1d6ac79da2f860e872a63470cff203"
@@ -269,10 +273,10 @@ locate-path@^5.0.0:
   dependencies:
     p-locate "^4.1.0"
 
-lodash@4.17.21, lodash@4.18.0:
-  version "4.18.0"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.0.tgz#dfd726f07ab2e39dd763de28fcf66e395c03e440"
-  integrity sha512-l1mfj2atMqndAHI3ls7XqPxEjV2J9ZkcNyHpoZA3r2T1LLwDB69jgkMWh71YKwhBbK0G2f4WSn05ahmQXVxupA==
+lodash@4.17.21, lodash@4.18.1:
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
+  integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
 
 p-limit@^2.2.0:
   version "2.3.0"
@@ -303,6 +307,11 @@ picocolors@^1.1.1:
   resolved "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz"
   integrity sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==
 
+punycode@^2.1.0:
+  version "2.3.1"
+  resolved "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz"
+  integrity sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==
+
 require-directory@^2.1.1:
   version "2.1.1"
   resolved "https://registry.npmjs.org/require-directory/-/require-directory-2.1.1.tgz"
@@ -323,10 +332,10 @@ set-blocking@^2.0.0:
   resolved "https://registry.npmjs.org/set-blocking/-/set-blocking-2.0.0.tgz"
   integrity sha512-KiKBS8AnWGEyLzofFfmvKwpdPzqiy16LvQfK3yv/fVH7Bj13/wl3JSR1J+rfgRE9q7xUJK4qvgS8raSOeLUehw==
 
-source-map-js@1.2.2:
-  version "1.2.2"
-  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.2.2.tgz#79fb88d97535a21cb27162cb05d211b67acea4ab"
-  integrity sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==
+source-map-js@1.3.0:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 string-width@^4.1.0, string-width@^4.2.0:
   version "4.2.3"
@@ -362,6 +371,13 @@ tldts@7.0.28:
   integrity sha512-+Zg3vWhRUv8B1maGSTFdev9mjoo8Etn2Ayfs4cnjlD3CsGkxXX4QyW3j2WJ0wdjYcYmy7Lx2RDsZMhgCWafKIw==
   dependencies:
     tldts-core "^7.0.28"
+
+uri-js@^4.2.2:
+  version "4.4.1"
+  resolved "https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz"
+  integrity sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==
+  dependencies:
+    punycode "^2.1.0"
 
 which-module@^2.0.0:
   version "2.0.1"
