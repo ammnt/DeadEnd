@@ -235395,6 +235395,7 @@
 ||leadsrx.com^
 ||leadstar.com.pl^
 ||leadswhence.com^
+||leadsy.ai^
 ||leads.383media.com^
 ||leads.alpha.com^
 ||leads.commercial.keurig.com^
