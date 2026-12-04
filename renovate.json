@@ -19,6 +19,11 @@
       "groupSlug": "npm-non-major",
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "matchPackageNames": ["js-yaml", "ajv"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }
