@@ -14,14 +14,13 @@
   "packageRules": [
     {
       "matchManagers": ["npm"],
-      "matchUpdateTypes": ["patch"],
-      "automerge": true,
-      "automergeType": "pr"
-    },
-    {
-      "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"],
-      "groupName": "npm non-major dependencies"
+      "groupName": "npm non-major dependencies",
+      "groupSlug": "npm-non-major",
+      "automerge": true,
+      "automergeType": "pr",
+      "separateMajorMinor": false,
+      "separateMultipleMajor": false
     }
   ]
 }
