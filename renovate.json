@@ -18,9 +18,7 @@
       "groupName": "npm non-major dependencies",
       "groupSlug": "npm-non-major",
       "automerge": true,
-      "automergeType": "pr",
-      "separateMajorMinor": false,
-      "separateMultipleMajor": false
+      "automergeType": "pr"
     }
   ]
 }
