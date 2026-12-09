@@ -19920,6 +19920,7 @@
 ||adsp.com^
 ||adsp.haberturk.com^
 ||adsp.ilse.nl^
+||adsp.io^
 ||adsqqclick.qq.com^
 ||adsquare.com^
 ||adsquasher.com^
@@ -123089,6 +123090,7 @@
 ||dsp.lomark.cn^
 ||dsp.mpartner.digital^
 ||dsp.newsbreak.com^
+||dsp.nt.technology^
 ||dsp.reacheffect.com^
 ||dsp.simba.taobao.com^
 ||dsp.snipermob.com^
@@ -142478,6 +142480,7 @@
 ||errors.house^
 ||errors.katemobile.ru^
 ||errors.perfectgonzo.com^
+||errors.purplecode.ru^
 ||errortablet.com^
 ||errortracking.deepl.com^
 ||errortracking.snapp.site^
@@ -293788,6 +293791,7 @@
 ||onetamilmv.team^
 ||onetandberg.com^
 ||onetap1309.ddns.net^
+||onetarget.ru^
 ||onetawakkul.com^
 ||onetawakul.com^
 ||onetechblog.tek1.top^
