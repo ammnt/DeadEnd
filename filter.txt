@@ -88671,6 +88671,7 @@
 ||collect.cap.ch^
 ||collect.cathaypacific.com^
 ||collect.chaordicsystems.com^
+||collect.cnblogs.com^
 ||collect.cloudsponge.com^
 ||collect.content.intl.miui.com^
 ||collect.dancovershop.com^
