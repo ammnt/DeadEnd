@@ -1,4 +1,4 @@
-! Last modified: 2026-12-10T23:19:18.884Z
+! Last modified: 2026-12-11T17:59:33.359Z
 
 /2calls/
 /aj[0-9]{4}\.online/
@@ -88671,8 +88671,8 @@
 ||collect.cap.ch^
 ||collect.cathaypacific.com^
 ||collect.chaordicsystems.com^
-||collect.cnblogs.com^
 ||collect.cloudsponge.com^
+||collect.cnblogs.com^
 ||collect.content.intl.miui.com^
 ||collect.dancovershop.com^
 ||collect.dolap.com^
