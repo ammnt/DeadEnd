@@ -1880,3 +1880,8 @@
 ||onetarget.ru^
 ||dsp.nt.technology^
 ||collect.cnblogs.com^
+||pixel-frontend.avito.ru^
+||collector-gmonit-prod.tccenter.ru^
+||a.ussp.io^
+||sp.linkssp.ru^
+||cnt.sputnik.ru^

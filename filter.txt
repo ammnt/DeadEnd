@@ -50361,6 +50361,7 @@
 ||a.tyncar.com^
 ||a.ucoz.net^
 ||a.ucoz.ru^
+||a.ussp.io^
 ||a.uhdtv.website^
 ||a.umbrosadigital.com^
 ||a.uwhealth.org^
@@ -87393,6 +87394,7 @@
 ||cnt.ramlife.ru^
 ||cnt.redotpay.net^
 ||cnt.spbland.ru^
+||cnt.sputnik.ru^
 ||cnt.sup.com^
 ||cnt.threewave.jp^
 ||cnt.tmefekt.pl^
@@ -88518,6 +88520,7 @@
 ||collector-cps-live.omnitrend.biz^
 ||collector-dev.cdp-dev.cnn.com^
 ||collector-eu-west-1.cdp.cnn.com^
+||collector-gmonit-prod.tccenter.ru^
 ||collector-hpn.ghostery.net^
 ||collector-internal-eu-west-1.cdp-dev.cnn.com^
 ||collector-main.trafficmanager.net^
@@ -310313,6 +310316,7 @@
 ||pixel*.adswizz.com^
 ||pixel*.production-public.tubi.io^
 ||pixel-config.reddit.com^
+||pixel-frontend.avito.ru^
 ||pixel-img.com^
 ||pixel-insight.ucweb.com^
 ||pixel-prod-2-1626934611.us-east-1.elb.amazonaws.com^
@@ -374333,6 +374337,7 @@
 ||sp.ldnews.com^
 ||sp.lenspk.com^
 ||sp.limpishdroning.com^
+||sp.linkssp.ru^
 ||sp.lohud.com^
 ||sp.mansfieldnewsjournal.com^
 ||sp.marionstar.com^
