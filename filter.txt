@@ -1,4 +1,4 @@
-! Last modified: 2026-12-17T13:38:42.664Z
+! Last modified: 2026-12-18T13:11:11.717Z
 
 /2calls/
 /aj[0-9]{4}\.online/
@@ -50361,9 +50361,9 @@
 ||a.tyncar.com^
 ||a.ucoz.net^
 ||a.ucoz.ru^
-||a.ussp.io^
 ||a.uhdtv.website^
 ||a.umbrosadigital.com^
+||a.ussp.io^
 ||a.uwhealth.org^
 ||a.velvet.by^
 ||a.vidone.net^
