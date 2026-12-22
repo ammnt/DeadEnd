@@ -16139,6 +16139,7 @@
 ||ac.art456.com^
 ||ac.asambeauty.com^
 ||ac.atpanel.com^
+||ac.avito.ru^
 ||ac.babsrv.com^
 ||ac.berlinonline.de^
 ||ac.ecai-report.com^
@@ -96982,6 +96983,7 @@
 ||cs-onlinehomevnmupdt.vantechddns.com^
 ||cs.adgtrk.com^
 ||cs.analytics.lego.com^
+||cs.avito.ru^
 ||cs.bulletproofsi.net^
 ||cs.c21-smica.com^
 ||cs.celebbusters.com^
@@ -250482,6 +250484,8 @@
 ||madsuk.aol.com^
 ||mads-eu.amazon.
 ||mads-fe.amazon.com^
+||mads-serve.magnit.ru^
+||mads-track.magnit.ru^
 ||mads.amazon.
 ||mads.aol.com^
 ||mads.bnet.com^
@@ -269639,6 +269643,7 @@
 ||mon-*.lemon8-app.com^
 ||mon-*.lemon8-app.us^
 ||mon.01l.xyz^
+||mon.avito.ru^
 ||mon.capcutapi.us^
 ||mon.domdog.io^
 ||mon.ingservices.nl^

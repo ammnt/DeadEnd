@@ -1885,3 +1885,8 @@
 ||a.ussp.io^
 ||sp.linkssp.ru^
 ||cnt.sputnik.ru^
+||mads-track.magnit.ru^
+||mads-serve.magnit.ru^
+||mon.avito.ru^
+||cs.avito.ru^
+||ac.avito.ru^
