@@ -1894,3 +1894,7 @@
 ||1mp2mkjbr.de^
 ||20184jlkf.de^
 ||23fe5ai7s.de^
+||stats.drozd.red^
+||telemetry.music.yandex.
+||ads-privacy-center.spotify.com^
+||gsitrix.com^

@@ -20236,6 +20236,7 @@
 ||ads-platform.zalo.me^
 ||ads-portal-cdn.vidaatv.net^
 ||ads-privacy-api.prd.mz.internal.unity3d.com^
+||ads-privacy-center.spotify.com^
 ||ads-prosto.com^
 ||ads-rain.com^
 ||ads-rdb.sol.no^
@@ -182334,6 +182335,7 @@
 ||gsiqerorqkxu.com^
 ||gsiswensaido.xyz^
 ||gsitojxupxpnv.website^
+||gsitrix.com^
 ||gsi-one.org^
 ||gsi.net.vn^
 ||gsjhehtqvin.com^
@@ -380203,6 +380205,7 @@
 ||stats.dreher-dreher.eu^
 ||stats.drewbolles.com^
 ||stats.drillisch-online.de^
+||stats.drozd.red^
 ||stats.drsaavedra.mx^
 ||stats.drtdentist.ro^
 ||stats.drugstore.com^
@@ -394198,6 +394201,7 @@
 ||telemetry.microsoft.com^
 ||telemetry.moveworks.com^
 ||telemetry.mozilla.org^
+||telemetry.music.yandex.
 ||telemetry.navigatorapp.net^
 ||telemetry.navispherecarrier.com^
 ||telemetry.nbcuott.com^
