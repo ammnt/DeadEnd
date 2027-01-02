@@ -10,10 +10,10 @@
     commander "^11.1.0"
     crypto-js "^4.2.0"
 
-"@adguard/filters-downloader@3.1.0", "@adguard/filters-downloader@3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@adguard/filters-downloader/-/filters-downloader-3.1.1.tgz#a613825bc84a8e214dcf93a009b0e0a3681e619b"
-  integrity sha512-iUaWJG5yA47RoJReqipH5b3fuoBG9Fuuw9LnbbLDJuuPS+5QxcgdfHVZ5wXZRnwP+AcQqFfteeJfp3Wt0OHHAQ==
+"@adguard/filters-downloader@3.1.0", "@adguard/filters-downloader@4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@adguard/filters-downloader/-/filters-downloader-4.1.0.tgz#278a51f82ef393465418710f4ed9d84535854e85"
+  integrity sha512-HRs7ZOI1sOEV9dENwC5b1vJikETZEolxnbRUB35rDaMQGjhDHZVlXGH6N6gtdWf/dRWnrmH5zYsK+jHOp59igw==
   dependencies:
     "@adguard/diff-builder" "1.1.9"
     crypto-js "4.2.0"
